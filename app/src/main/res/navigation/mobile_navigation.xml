@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_feedback">  <!-- стартовый экран — Обратная связь -->
+
+    <fragment
+        android:id="@+id/nav_feedback"
+        android:name="com.example.navigationapp.FeedbackFragment"
+        android:label="Обратная связь"
+        tools:layout="@layout/fragment_feedback" />
+
+    <fragment
+        android:id="@+id/nav_test"
+        android:name="com.example.navigationapp.TestFragment"
+        android:label="Тестирование"
+        tools:layout="@layout/fragment_test" />
+
+    <fragment
+        android:id="@+id/nav_notification"
+        android:name="com.example.navigationapp.NotificationFragment"
+        android:label="Уведомления"
+        tools:layout="@layout/fragment_notification" />
+
+</navigation>
